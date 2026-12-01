@@ -4,6 +4,6 @@
 # stopped at 2.11). torchaudio is not needed. Silero VAD for the VAC is not a pip package
 # here (silero-vad would pull torchaudio): setup copies silero_vad.jit into the models folder.
 torch==2.14.1+cu126
-librosa==1.0.0
+librosa==1.0.1
 tiktoken==0.14.0
 tqdm==4.70.1
